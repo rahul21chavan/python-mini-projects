@@ -1,5 +1,7 @@
 # Python Projects
 
+> **Moved:** this work now lives in [python-pyspark-learning/python-mini-projects](https://github.com/rahul21chavan/python-pyspark-learning/tree/main/python-mini-projects). This repository is archived.
+
 Small beginner Python projects.
 
 | File | Project |
